@@ -1,13 +1,13 @@
 3D Tube Joint Visualizer
 This is an interactive desktop application that enables users to create, visualize, and manipulate joints between hollow rectangular metal tubes in a 3D workspace. The application is built using HTML/CSS/JavaScript (Three.js) for the visualization and packaged as a standalone executable using Electron.
-App Description (Less than 350 characters)
+App Description 
 This interactive desktop app visualizes tube joints in 3D. Users can create, drag, and rotate hollow rectangular tubes, preview miter cuts in real-time, and apply precise joints (0°-180° snapping). It supports multi-tube assemblies and saves states persistently.
 Features
 Hollow Tube Geometry: Tubes are rendered as visually accurate hollow structures (using THREE.ExtrudeGeometry).
 Interactive Controls: Use mouse/trackpad to Zoom, Pan, and Rotate the camera (Orbit Controls). Use the Transform Controls (Move/Rotate) to position the selected tube.
 Real-time Joint Preview: A semi-transparent red plane shows the potential miter cut when dragging a tube near the fixed Base Tube.
 Miter Joint Application: Calculates and applies the permanent miter cut using Three.js Clipping Planes.
-Angle Snapping: Snap the selected tube to common joint angles: 0°, 45°, 90°, 135°, and 180°.
+Angle Snapping: Snap the selected tube to common joint angles:  45°, 90° and 135°.
 Persistence: Assembly structure (tubes, position, cuts) can be saved and loaded using Firebase Firestore (requires environment setup for full functionality).
 Setup and Running (Web/Development Mode)
 If you only wish to test the web application locally without packaging:
