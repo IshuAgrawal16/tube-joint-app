@@ -1,0 +1,34 @@
+{
+  "name": "tube-joint-app",
+  "version": "1.0.0",
+  "description": "3D Tube Joint Visualizer",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build:electron": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "author": "Your Name or Company",
+  "build": {
+    "appId": "com.yourcompany.tubejointvisualizer",
+    "productName": "TubeJointVisualizer",
+    "files": [
+      "**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico" 
+    },
+    "mac": {
+      "category": "public.app-category.developer-tools",
+      "icon": "icon.png" 
+    }
+  },
+  "devDependencies": {
+    "electron": "^X.X.X",
+    "electron-builder": "^Y.Y.Y"
+  }
+}
